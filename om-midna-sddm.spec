@@ -1,10 +1,10 @@
 Name: om-midna-sddm
 Version: 0.6
-Release: 1
+Release: 2
 License: GPL
 Group: Graphical desktop/KDE
 Summary: SDDM Login theme adapted for OpenMandriva based on KaOS Midna
-Url: https://kaosx.us
+Url: https://kaosx.us/
 # https://github.com/KaOSx/midna/tree/master/sddm/midna
 Source:%{name}-%version.tar.gz
 BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-buildroot
